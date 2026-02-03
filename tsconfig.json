@@ -7,6 +7,8 @@
     "importHelpers": true,
     "moduleResolution": "node",
     "skipLibCheck": true,
+    "allowJs": true,
+    "noImplicitAny": false,
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
     "forceConsistentCasingInFileNames": true,
@@ -33,7 +35,8 @@
     "src/**/*.tsx",
     "src/**/*.vue",
     "tests/**/*.ts",
-    "tests/**/*.tsx"
+    "tests/**/*.tsx",
+    "*.d.ts"
   ],
   "exclude": [
     "node_modules"
